@@ -1,0 +1,135 @@
+{
+    "touches": {
+      "haut": [
+        "z",
+        "w",
+        "up"
+      ],
+      "bas": [
+        "s",
+        "down"
+      ],
+      "gauche": [
+        "q",
+        "a",
+        "left"
+      ],
+      "droite": [
+        "d",
+        "right"
+      ],
+      "avant": [
+        "z",
+        "w"
+      ],
+      "arriere": [
+        "s"
+      ],
+      "valider": [
+        "return",
+        "space",
+        "e"
+      ],
+      "annuler": [
+        "escape",
+        "backspace",
+        "x"
+      ],
+      "menu": [
+        "tab",
+        "m"
+      ],
+      "pouvoir": [
+        "p",
+        "c"
+      ],
+      "courir": [
+        "left shift",
+        "right shift"
+      ],
+      "plein_ecran": [
+        "f11"
+      ],
+      "sprint": [
+        "left shift"
+      ],
+      "saut": [
+        "space"
+      ],
+      "glisse": [
+        "left control",
+        "mouse4"
+      ],
+      "tir": [
+        "left mouse"
+      ],
+      "viser": [
+        "right mouse"
+      ],
+      "recharge": [
+        "r"
+      ],
+      "titan": [
+        "f"
+      ],
+      "interagir": [
+        "e"
+      ],
+      "tactique": [
+        "g"
+      ],
+      "grappin": [
+        "middle mouse"
+      ],
+      "arme1": [
+        "1"
+      ],
+      "arme2": [
+        "2"
+      ],
+      "arme_suiv": [
+        "scroll up"
+      ],
+      "arme_prec": [
+        "scroll down"
+      ],
+      "melee": [
+        "mouse5"
+      ],
+      "soin": [
+        "h"
+      ],
+      "armure": [
+        "b"
+      ],
+      "ordre_suivre": [
+        "3"
+      ],
+      "ordre_garder": [
+        "4"
+      ],
+      "ordre_aller": [
+        "5"
+      ],
+      "ordre_attaquer": [
+        "6"
+      ]
+    },
+    "souris": {
+      "sensibilite": 40,
+      "inverser_y": false,
+      "fov": 120
+    },
+    "graphismes": {
+      "plein_ecran": false,
+      "echelle": 2,
+      "fps_max": 120,
+      "ambiance": true,
+      "scanlines": true,
+      "qualite": "moyen"
+    },
+    "audio": {
+      "volume": 0.5,
+      "muet": false
+    }
+  }
